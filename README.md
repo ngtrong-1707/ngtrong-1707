@@ -1,115 +1,154 @@
 <div align="center">
 
-<pre>
-███╗   ██╗ ██████╗ ████████╗██████╗  ██████╗ ███╗   ██╗ ██████╗
-████╗  ██║██╔════╝ ╚══██╔══╝██╔══██╗██╔═══██╗████╗  ██║██╔════╝
-██╔██╗ ██║██║  ███╗   ██║   ██████╔╝██║   ██║██╔██╗ ██║██║  ███╗
-██║╚██╗██║██║   ██║   ██║   ██╔══██╗██║   ██║██║╚██╗██║██║   ██║
-██║ ╚████║╚██████╔╝   ██║   ██║  ██║╚██████╔╝██║ ╚████║╚██████╔╝
-╚═╝  ╚═══╝ ╚═════╝    ╚═╝   ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝ ╚═════╝
-</pre>
+```text
+┌─────────────────────────────────────────────────────────────┐
+│  mochi@uth:~$ whoami                                        │
+│  Nguyễn Đình Minh Trọng — aka Mochi                         │
+│  Data Science & AI student · Year 2 · HCMC, Vietnam         │
+│                                                             │
+│  mochi@uth:~$ echo $GOAL                                    │
+│  Data Engineer · Data Analyst · Software Engineer           │
+└─────────────────────────────────────────────────────────────┘
+```
 
-# `ngtrong-1707`
+<a href="https://git.io/typing-svg"><img height="40" alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=00BFA6&center=true&vCenter=true&width=640&lines=Turning+curiosity+into+code.;And+code+into+useful+things.;Still+learning.+Still+building.;H%E1%BB%8Dc+th%E1%BA%ADt.+L%C3%A0m+th%E1%BA%ADt.+Ti%E1%BA%BFn+b%E1%BB%99+th%E1%BA%ADt." /></a>
 
-### Nguyễn Đình Minh Trọng
-
-_"Turning curiosity into code, and code into useful things."_
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=00BFA6&center=true&vCenter=true&width=680&lines=AI+%26+Data+Student;Building+practical+products+with+Python;Computer+Vision+%7C+Machine+Learning+%7C+Data+Apps;Learn.+Build.+Improve.+Repeat.)](https://git.io/typing-svg)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=00BFA6)](https://ngtrong1707.vercel.app/)
-[![MochiShop](https://img.shields.io/badge/MochiShop_Store-0D1117?style=for-the-badge&logo=cloudflare&logoColor=00BFA6)](https://www.mochishop.cloud/)
-[![VSL Live Demo](https://img.shields.io/badge/VSL_AI_Studio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00BFA6)](https://vn-sign-language-recognition.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00BFA6)](https://www.linkedin.com/in/minh-tr%E1%BB%8Dng-nguy%E1%BB%85n-%C4%91%C3%ACnh-ba2023274/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=00BFA6)](https://leetcode.com/u/user6877XP/)
-[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00BFA6)](mailto:minhtrong.ng1707@gmail.com)
+<p>
+  <a href="https://ngtrong1707.vercel.app/"><img height="22" alt="Portfolio" src="https://img.shields.io/badge/portfolio-0D1117?style=flat-square&logo=vercel&logoColor=00BFA6" /></a>
+  <a href="https://www.linkedin.com/in/minh-tr%E1%BB%8Dng-nguy%E1%BB%85n-%C4%91%C3%ACnh-ba2023274/"><img height="22" alt="LinkedIn" src="https://img.shields.io/badge/linkedin-0D1117?style=flat-square&logo=linkedin&logoColor=00BFA6" /></a>
+  <a href="https://leetcode.com/u/user6877XP/"><img height="22" alt="LeetCode" src="https://img.shields.io/badge/leetcode-0D1117?style=flat-square&logo=leetcode&logoColor=00BFA6" /></a>
+  <a href="mailto:minhtrong.ng1707@gmail.com"><img height="22" alt="Email" src="https://img.shields.io/badge/email-0D1117?style=flat-square&logo=gmail&logoColor=00BFA6" /></a>
+</p>
 
 </div>
 
 ---
 
-## `whoami`
+### `> cat about.md`
 
-```python
-class NguyenDinhMinhTrong:
-    username = "ngtrong-1707"
-    location = "Vietnam"
-    role = "Student | AI & Data Enthusiast"
+I'm a second-year **Data Science & AI** student at **UTH** (Ho Chi Minh City University of Transport), expected to graduate in **2028**.
 
-    interests = [
-        "Computer Vision & Machine Learning",
-        "Data analysis and interactive dashboards",
-        "Useful software built from real problems",
-    ]
+I don't have a long list of awards yet. What I do have is a habit: pick a real problem, learn what it takes, and ship something that works. This profile is my learning log, out in the open.
 
-    currently = [
-        "Building a real-time Vietnamese sign language recognizer",
-        "Strengthening Python, SQL, and software engineering skills",
-        "Learning by shipping projects end to end",
-    ]
+> *"Chậm mà chắc."* Slow, but steady.
 
-    mindset = "Learn deeply. Build clearly. Improve daily."
+---
 
-    def say_hi(self):
-        return "Nice to meet you. Let's build something useful."
+### `> ls ./projects --featured`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[VN Sign Language Recognition](https://github.com/ngtrong-1707/VN-Sign-Language-Recognition)**
+<br/><sub>Real-time Vietnamese Sign Language recognizer</sub>
+
+- MediaPipe Holistic → 258-d landmarks/frame
+- Bi-GRU + Temporal Attention, 20 signs
+- ONNX Runtime: **~0.88 ms** inference on CPU
+- FastAPI + WebSocket web studio, Vietnamese TTS
+
+`Python` `PyTorch` `ONNX` `FastAPI` `OpenCV`
+
+[**Live demo →**](https://vn-sign-language-recognition.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+**[Mochi Portfolio](https://ngtrong1707.vercel.app/)**
+<br/><sub>An interactive, shell-style personal site</sub>
+
+- Command palette (`Ctrl K`) and terminal-like navigation
+- Multiple switchable themes
+- Works offline, deployed on Vercel
+
+`JavaScript` `HTML/CSS` `Vercel`
+
+[**Visit →**](https://ngtrong1707.vercel.app/)
+
+</td>
+</tr>
+</table>
+
+---
+
+### `> cat roadmap.yml`
+
+```yaml
+target_roles: [Data Engineer, Data Analyst, Software Engineer]
+
+now_learning:
+  data:     [SQL (advanced), data modeling, ETL pipelines, Power BI]
+  engineer: [Docker, Linux, Git workflows, clean code]
+  core:     [data structures & algorithms, OOP, databases]
+
+next_up:    [Airflow, Spark, cloud data platforms, system design]
+graduation: 2028
 ```
 
 ---
 
-## `featured_work`
+### `> git log --oneline milestones`
 
+```text
+a3f9c21  (HEAD) keep learning, keep shipping
+7be1d04  ship VSL recognizer with real-time web demo
+51c8e9a  build interactive portfolio
+0d2a6f3  start Data Science & AI at UTH
+e19b7c0  init: hello, world
+```
+
+<sub>Awards & certificates: `TODO`, still in progress.</sub>
 
 ---
 
-## `tech_stack`
+### `> ls ./stack`
 
 <div align="center">
 
-**Languages**
+<img height="44" src="https://skillicons.dev/icons?i=python,c,cpp,js,html,css&theme=dark" /><br/>
+<img height="44" src="https://skillicons.dev/icons?i=pytorch,sklearn,postgres,mysql&theme=dark" /><br/>
+<img height="44" src="https://skillicons.dev/icons?i=git,github,linux,docker,vscode,vercel&theme=dark" />
 
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00BFA6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=00BFA6)
-![C](https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c&logoColor=00BFA6)
-![C++](https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=c%2B%2B&logoColor=00BFA6)
-![SQL](https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=00BFA6)
-
-**AI, Data & Web**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-0D1117?style=for-the-badge&logo=pytorch&logoColor=00BFA6)
-![OpenCV](https://img.shields.io/badge/OpenCV-0D1117?style=for-the-badge&logo=opencv&logoColor=00BFA6)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=00BFA6)
-![Pandas](https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=00BFA6)
-![NumPy](https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=00BFA6)
-![Streamlit](https://img.shields.io/badge/Streamlit-0D1117?style=for-the-badge&logo=streamlit&logoColor=00BFA6)
-
-**Tools & Environment**
-
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=00BFA6)
-![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=00BFA6)
-![Jupyter](https://img.shields.io/badge/Jupyter-0D1117?style=for-the-badge&logo=jupyter&logoColor=00BFA6)
-![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=00BFA6)
+<sub>+ Pandas · NumPy · OpenCV · MediaPipe · ONNX · FastAPI · Streamlit · Jupyter</sub>
 
 </div>
 
 ---
 
-## `build_principles`
+### `> ./stats.sh`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ngtrong-1707&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00BFA6&icon_color=00BFA6&text_color=C9D1D9&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ngtrong-1707&layout=compact&hide_border=true&bg_color=0D1117&title_color=00BFA6&text_color=C9D1D9" />
+
+<img height="165" src="https://streak-stats.demolab.com?user=ngtrong-1707&hide_border=true&background=0D1117&ring=00BFA6&fire=00BFA6&currStreakLabel=00BFA6&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ngtrong-1707&bg_color=0D1117&color=C9D1D9&line=00BFA6&point=FFFFFF&area=true&area_color=00BFA6&hide_border=true" />
+
+</div>
+
+---
+
+### `> cat fun_facts.txt`
+
+```text
+☕  runs on cà phê sữa đá
+🐱  cat person, no exceptions
+🎌  anime between debugging sessions
+⚔️  Genshin Impact traveler (UID 834926751)
+🍡  "Mochi" — soft outside, stubborn about learning inside
+```
+
+---
 
 <div align="center">
 
 ```text
-┌──────────────────────────────────────────────────────────┐
-│                                                          │
-│   01. Learn the fundamentals, not only the framework.    │
-│   02. Turn ideas into working, useful systems.           │
-│   03. Keep it simple, then make it better.               │
-│   04. Measure progress by what you can build today.      │
-│                                                          │
-│               Học thật. Làm thật. Tiến bộ thật.          │
-│                                                          │
-└──────────────────────────────────────────────────────────┘
+mochi@uth:~$ echo "Thanks for stopping by. Let's build something useful."
 ```
 
-![Profile views](https://komarev.com/ghpvc/?username=ngtrong-1707&label=PROFILE+VIEWS&color=00BFA6&style=flat-square)
+<img height="20" alt="Profile views" src="https://komarev.com/ghpvc/?username=ngtrong-1707&label=views&color=00BFA6&style=flat-square" />
 
 </div>
