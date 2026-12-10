@@ -58,25 +58,6 @@ class NguyenDinhMinhTrong:
 
 ## `featured_work`
 
-### [Vietnamese Sign Language Recognition](https://github.com/ngtrong-1707/VN-Sign-Language-Recognition) · [Live Demo ↗](https://vn-sign-language-recognition.vercel.app/)
-
-A real-time video-to-text and speech system for Vietnamese Sign Language, built to make communication more accessible. It combines MediaPipe landmark extraction (258-d vector/frame) with a Bi-GRU + Temporal Attention model and ONNX Runtime (`<1ms` CPU inference), deployed live with interactive 2D Skeleton & AI simulation at **[vn-sign-language-recognition.vercel.app](https://vn-sign-language-recognition.vercel.app/)**.
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-vn--sign--language--recognition.vercel.app-00BFA6?style=flat-square&logo=vercel&logoColor=white)](https://vn-sign-language-recognition.vercel.app/)
-![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00BFA6)
-![PyTorch](https://img.shields.io/badge/PyTorch-0D1117?style=flat-square&logo=pytorch&logoColor=00BFA6)
-![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-0D1117?style=flat-square&logo=onnx&logoColor=00BFA6)
-![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=00BFA6)
-![OpenCV](https://img.shields.io/badge/OpenCV-0D1117?style=flat-square&logo=opencv&logoColor=00BFA6)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0D1117?style=flat-square&logo=google&logoColor=00BFA6)
-
-### [MochiShop — Automated Digital Commerce & AI Storefront](https://www.mochishop.cloud/) · [Google Pixel Auto ↗](https://www.mochishop.cloud/Google-Pixel)
-
-An automated 24/7 digital storefront offering 680+ AI & software subscriptions (ChatGPT, Claude, Gemini, Cursor, Canva), real-time Google Pixel Pro upgrades (`Extract`, `Autopay`, `PayAdd` queue engine with 2FA Base32 sanitization and live API health polling), and instant SheerID student verification at **[mochishop.cloud](https://www.mochishop.cloud/)**.
-
-[![Live Store](https://img.shields.io/badge/Live_Store-mochishop.cloud-8B5CF6?style=flat-square&logo=cloudflare&logoColor=white)](https://www.mochishop.cloud/)
-![Automation](https://img.shields.io/badge/24%2F7_Queue_Automation-0D1117?style=flat-square&logo=fastapi&logoColor=00BFA6)
-![Payments](https://img.shields.io/badge/VietQR_%7C_MoMo_%7C_PayPal-0D1117?style=flat-square&logo=stripe&logoColor=00BFA6)
 
 ---
 
