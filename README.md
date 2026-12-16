@@ -40,17 +40,7 @@ I don't have a long list of awards yet. What I do have is a habit: pick a real p
 <tr>
 <td width="50%" valign="top">
 
-**[VN Sign Language Recognition](https://github.com/ngtrong-1707/VN-Sign-Language-Recognition)**
-<br/><sub>Real-time Vietnamese Sign Language recognizer</sub>
 
-- MediaPipe Holistic → 258-d landmarks/frame
-- Bi-GRU + Temporal Attention, 20 signs
-- ONNX Runtime: **~0.88 ms** inference on CPU
-- FastAPI + WebSocket web studio, Vietnamese TTS
-
-`Python` `PyTorch` `ONNX` `FastAPI` `OpenCV`
-
-[**Live demo →**](https://vn-sign-language-recognition.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
