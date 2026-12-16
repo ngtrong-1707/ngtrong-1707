@@ -45,7 +45,7 @@ I don't have a long list of awards yet. What I do have is a habit: pick a real p
 </td>
 <td width="50%" valign="top">
 
-**[Mochi Portfolio](https://ngtrong1707.vercel.app/)**
+**[Mochi Portfolio](https://minhtrongit.cv/)**
 <br/><sub>An interactive, shell-style personal site</sub>
 
 - Command palette (`Ctrl K`) and terminal-like navigation
