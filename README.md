@@ -36,15 +36,6 @@ I don't have a long list of awards yet. What I do have is a habit: pick a real p
 
 ### `> ls ./projects --featured`
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-
-
-</td>
-<td width="50%" valign="top">
-
 **[Mochi Portfolio](https://minhtrongit.cv/)**
 <br/><sub>An interactive, shell-style personal site</sub>
 
@@ -55,10 +46,6 @@ I don't have a long list of awards yet. What I do have is a habit: pick a real p
 `JavaScript` `HTML/CSS` `Vercel`
 
 [**Visit →**](https://ngtrong1707.vercel.app/)
-
-</td>
-</tr>
-</table>
 
 ---
 
