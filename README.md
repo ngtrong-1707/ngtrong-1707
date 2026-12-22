@@ -45,7 +45,7 @@ I don't have a long list of awards yet. What I do have is a habit: pick a real p
 
 `JavaScript` `HTML/CSS` `Vercel`
 
-[**Visit →**](https://ngtrong1707.vercel.app/)
+[**Visit →**](https://minhtrongit.cv/)
 
 ---
 
